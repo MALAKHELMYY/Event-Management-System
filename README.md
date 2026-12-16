@@ -11,13 +11,23 @@
 | **Java version** | 25 (Java SE 25.0.1 LTS) |
 | **IDE** | NetBeans |
 
-| # | Member | Student ID | Contribution |
+| # | Member | Student ID |
+|---|---|---|
+| 1 | Marwa Mohamed Hassan | 2301138 |
+| 2 | Mennatallah Abdelrahman | 2300924 |
+| 3 | Malak Mostafa Helmy | 2300713 |
+| 4 | Giovanni Boulis | 2300063 |
+| 5 | Adham Khaled | 2300191 |
+
+## Member contributions
+
+| Group | Member | Classes | Pattern |
 |---|---|---|---|
-| 1 | Marwa Mohamed Hassan | 2301138 | Model: `Participant`, `Registration`, `Event`, `EventCatalog`; UML export; README |
-| 2 | Mennatallah Abdelrahman | 2300924 | State pattern: `EventState`, `OpenState`, `FullState`, `CancelledState` |
-| 3 | Malak Mostafa Helmy | 2300713 | Strategy and Observer: `RegistrationPolicy`, `StudentPolicy`, `StaffPolicy`, `EventObserver`, `ParticipantNotifier`, `AuditLogger` |
-| 4 | Giovanni Boulis | 2300063 | Iterator and Command: `Waitlist`, `PriorityWaitlistIterator`, `Command`, `RegisterCommand`, `CancelCommand`, `CommandHistory` |
-| 5 | Adham Khaled | 2300191 | MVC: `ConsoleView`, `EventController`, `Main` (sample data and demo) |
+| 1. Core model | Marwa Mohamed Hassan | `Participant`, `Registration`, `Event`, `EventCatalog` | Model (MVC) |
+| 2. States | Mennatallah Abdelrahman | `EventState`, `OpenState`, `FullState`, `CancelledState` | State |
+| 3. Policies and Observers | Malak Mostafa Helmy | `RegistrationPolicy`, `StudentPolicy`, `StaffPolicy`, `EventObserver`, `ParticipantNotifier`, `AuditLogger` | Strategy, Observer |
+| 4. Waitlist | Giovanni Boulis | `Waitlist`, `PriorityWaitlistIterator` | Iterator |
+| 5. Commands, Controller, View, Main | Adham Khaled | `Command`, `RegisterCommand`, `CancelCommand`, `CommandHistory`, `EventController`, `ConsoleView`, `Main` | Command, MVC |
 
 ## What the system does
 
