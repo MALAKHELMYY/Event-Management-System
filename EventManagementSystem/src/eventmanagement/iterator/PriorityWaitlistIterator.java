@@ -6,7 +6,6 @@ package eventmanagement.iterator;
 
 import eventmanagement.model.Participant;
 import java.util.ArrayList;
-import java.util.Collections;
 import java.util.Comparator;
 import java.util.Iterator;
 import java.util.List;
@@ -19,12 +18,7 @@ public class PriorityWaitlistIterator implements Iterator<Participant> {
 
     public PriorityWaitlistIterator(List<Participant> source) {
         this.sorted = new ArrayList<>(source);
-        Collections.sort(this.sorted, new Comparator<Participant>() {
-            @Override
-            public int compare(Participant a, Participant b) {
-                return Boolean.compare(b.isStaff(), a.isStaff());
-            }
-        });
+        this.sorted.sort(Comparator.comparingInt(p -> p.getPolicy().getPriority()));
     }
 
     @Override
