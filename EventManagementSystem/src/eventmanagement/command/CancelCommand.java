@@ -14,15 +14,21 @@ public class CancelCommand implements Command {
         this.succeeded = false;
     }
 
-    @Override
-    public void execute() {
-        boolean wasRegistered = event.isRegistered(participant);
+  @Override
+public void execute() {
+    boolean wasRegistered = event.isRegistered(participant);
+    boolean wasWaiting = event.getWaitlist().contains(participant);
 
-        event.cancel(participant);
+    event.cancel(participant);
 
-        this.succeeded = wasRegistered && !event.isRegistered(participant);
-    }
+    boolean leftSeat =
+        wasRegistered && !event.isRegistered(participant);
 
+    boolean leftWaitlist =
+        wasWaiting && !event.getWaitlist().contains(participant);
+
+    succeeded = leftSeat || leftWaitlist;
+}
     @Override
     public void undo() {
         if (!succeeded) {
