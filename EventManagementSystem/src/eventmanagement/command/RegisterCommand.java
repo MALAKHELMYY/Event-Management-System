@@ -30,13 +30,11 @@ public class RegisterCommand implements Command {
     @Override
     public void undo() {
         if (!succeeded) {
-            return;
-        }
-        if (event.isRegistered(participant)) {
-            event.cancel(participant);
-        } else if (event.getWaitlist() != null && event.getWaitlist().contains(participant)) {
-            event.getWaitlist().remove(participant);
-        }
+        return;
+    }
+
+    event.cancel(participant);
+    succeeded = false;
     }
 
     @Override
