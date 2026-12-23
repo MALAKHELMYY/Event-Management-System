@@ -10,12 +10,16 @@ public class CommandHistory {
     }
 
     public void run(Command c) {
-        if (c == null) {
-            return;
-        }
-        c.execute();
+    if (c == null) {
+        return;
+    }
+
+    c.execute();
+
+    if (c.isSucceeded()) {
         undoStack.push(c);
     }
+}
 
     public void undoLast() {
         if (!isEmpty()) {
